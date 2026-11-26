@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoa Xinh iu 🌸 | Danh Sách Sản Phẩm</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#fff8fb] text-slate-800 min-h-screen antialiased">
+
+  <div class="max-w-6xl mx-auto px-4 py-6 sm:py-8">
+    <!-- Nhận diện cá nhân TikTok: gọn nhẹ, không ảnh hưởng danh sách sản phẩm -->
+    <a href="https://www.tiktok.com/@hoaxinhiuzz" target="_blank" rel="noopener noreferrer"
+       class="mb-6 flex items-center gap-3 rounded-2xl border border-pink-100 bg-white/90 p-3 shadow-sm transition hover:border-pink-200 hover:shadow-md">
+      <img src="https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/4a5ffc5d7bfd78c972e189501b956f4f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=db552ca6&x-expires=1795852800&x-signature=gUuAEAja%2FSnHGt9kUUNTiHYvzPY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my"
+           alt="Hoa Xinh iu" width="56" height="56"
+           class="h-20 w-20 shrink-0 rounded-full border-2 border-pink-200 object-cover">
+      <span class="min-w-0 flex-1">
+        <span class="block text-base font-bold text-slate-800">Hoa Xinh iu <span class="text-pink-500">🌸</span></span>
+        <span class="block text-sm text-slate-500">@hoaxinhiuzz · Góc nhỏ của Hoa</span>
+      </span>
+      <span class="shrink-0 rounded-full bg-pink-700 px-4 py-2 text-xs font-semibold text-white shadow-sm">TikTok ↗</span>
+    </a>
+
+    <!-- Header, Select chọn tập & Ô tìm kiếm -->
+    <header class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-8">
+      <div>
+        <div class="flex items-center gap-3">
+          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+            List Sản Phẩm Theo Từng Tập Video Trên Kênh Nhé Các Tình Iu &#10084;
+          </h1>
+          <a href="https://www.tiktok.com/@hoaxinhiuzz" target="_blank" rel="noopener noreferrer"
+             title="Quét mã để truy cập TikTok @hoaxinhiuzz"
+             class="group flex shrink-0 items-center gap-2 rounded-xl border border-pink-200 bg-white p-1.5 pr-2.5 shadow-sm hover:border-pink-300 hover:shadow transition"
+             aria-label="Mã QR truy cập TikTok Hoa Xinh iu">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMYAAADGCAIAAAAG+WgKAAADkUlEQVR42u3dMW7cMBAF0DjwsVKl8ZnduPKhAqRITmBYGPwZktJ79cYr7X6Q+aCWfPn35+8PyPnpI0CkEClECkQKkUKkQKQQKUQKRIper1de9Pbr98JLfP/8+PZ6rrym9pdT/2ryvia/C6MUJj5ECpECkeL0xlf7n3/NZOdKXWGqu9U+1bXfhVEKEx8ihUiBSHG/xpdqB31tJdWeUr1ssgOu/S6MUpj4EClECkSK+zW+SX1PddZeU2tYqX5nlMLEByKFSCFScKfGV7N2PfGu/c4ohUghUogUiBRPaHz795fUql/f9aTefe13YZRCpBApRApEitMb39odI1M96Mpd9P3+LvV3dvsujFKIFCKFSIFIsY2XE09g79uZpK9z9f3S0CiFiQ9ECpFCpOALxfP4Jver3K05pq7wyr33fRp9/dcohYkPkUKkQKTYxuI1vt3W1Cad+MSmxoeJD5ECkUKkeELjm+xcfR0w1VL77mLyM0z1caMUJj5ECpECkWIbxZ1b1u4qmWpGqV1Z+s7jSzXryedpjVKY+BApRApEim1cWuNL9Y7JJy13e6pz7WpdqoEapTDxIVIgUogUR7m0xrf/2eV9u6nU+m9fn5r8NDzViYkPkQKRQqR4QuNb+/Rj39l2qb0x9++JtbuoXbNRChMfIoVIgUhxVuNL9YXJM8cne2LtCvuelU2tHhqlMPEhUiBSiBQaX7YvpBrN5JpjqoGmdlxZu6+OUQoTHyKFSIFIsY3Yzi2pvpBqhX2rh6lWuHavm77eapTCxIdIIVIgUpzV+Pqa2mSfukff7FvfTN2FUQoTHyKFSIFI8czG19ewUn1z7ZkOfS217/MxSmHiQ6QQKRApTm98fXuM1N4r1ad2W3PcrV1a48PEh0iBSCFSPKHx7WayFabeve93c6mmpvFh4kOkQKQQKW6neB7fpMmdJ9feaV8L62uXRilMfIgUIgUixemNr68d9HWT2kkHV97rxP47+a+MUpj4EClECkSK0xtframlOsVuK3F9rXDylEOjFCY+RApECpFC49uzYaXaU6271V4zec7CZE80SmHiQ6QQKRApNL5uqR6UWr/r27llt98nGqUQKUQKkQKR4n6Nb7ez5PpOH+j7FWFqrXDtyYNGKUx8iBQiBSLF6Y1v7S/pJvvd5EpcrVn37cNp5xZMfIgUiBQixeGOPI8PoxQiBSKFSCFSIFKIFCIFIoVIIVI82H+khShpVcfUfQAAAABJRU5ErkJggg==" alt="QR TikTok @hoaxinhiuzz" width="48" height="48"
+                 class="h-16 w-16 rounded-md" loading="lazy" decoding="async">
+            <span class="hidden sm:block text-[11px] leading-tight font-semibold text-pink-600">
+              Quét mã<br>theo dõi Hoa
+            </span>
+          </a>
+        </div>
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500 mt-1">
+          <span id="totalCount">Đang đồng bộ danh sách...</span>
+          <!-- Đồng bộ dữ liệu chạy ngầm, không hiển thị trạng thái -->
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full lg:w-auto">
+        <button id="backToFirstPageBtn" type="button"
+          class="hidden shrink-0 px-3.5 py-2.5 rounded-xl border border-pink-200 bg-white text-sm font-semibold text-pink-600 shadow-sm hover:bg-pink-50 hover:border-pink-300 transition whitespace-nowrap">
+          ↑ Về trang đầu
+        </button>
+        <select
+          id="episodeSelect"
+          title="Chọn nhanh tập"
+          class="px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl shadow-sm text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-pink-300 transition shrink-0"
+        >
+          <option value="__ALL__">Tất cả các tập</option>
+        </select>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Tìm tập, STT, tên, ghi chú..."
+          class="w-full sm:w-64 px-4 py-2.5 bg-white border border-slate-200 rounded-xl shadow-sm text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-pink-300 transition"
+        />
+      </div>
+    </header>
+
+    <!-- Trạng thái tải lần đầu -->
+    <div id="loading" class="text-center py-16 text-slate-500">
+      <div class="inline-block w-8 h-8 border-4 border-pink-400 border-t-transparent rounded-full animate-spin mb-3"></div>
+      <p class="text-sm font-medium">Đang tải danh sách sản phẩm...</p>
+    </div>
+
+    <!-- Thông báo lỗi -->
+    <div id="errorBox" class="hidden max-w-2xl mx-auto my-8 p-5 rounded-2xl bg-red-50 border border-red-200 text-red-800 text-sm space-y-1.5">
+      <p id="errorTitle" class="font-semibold">Không thể tải dữ liệu</p>
+      <p id="errorDetail" class="text-xs text-red-700 break-words"></p>
+    </div>
+
+    <!-- Lưới sản phẩm -->
+    <main id="productGrid" class="hidden grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 sm:gap-6"></main>
+    <nav id="pagination" class="hidden flex items-center justify-center gap-3 mt-8" aria-label="Phân trang">
+      <button id="prevPageBtn" type="button" class="px-5 py-2.5 rounded-lg border border-pink-200 bg-white text-sm font-medium text-slate-700 hover:bg-pink-50 disabled:opacity-35 disabled:cursor-not-allowed transition">Trước</button>
+      <button id="nextPageBtn" type="button" class="px-5 py-2.5 rounded-lg border border-pink-200 bg-white text-sm font-medium text-slate-700 hover:bg-pink-50 disabled:opacity-35 disabled:cursor-not-allowed transition">Tiếp</button>
+    </nav>
+  </div>
+
+  <script>
+    // Endpoint được giữ nguyên theo cấu hình ban đầu.
+    const ENCODED_SOURCE = (() => {
+      const rawUrl = 'https://script.google.com/macros/s/AKfycby3Dnmv8K0pguWnBGpJPnGS0ocjG27_T652r_oMAL2t0D_FQ6Jk-q4ujYbNFSIY0Em9/exec';
+      const reversed = rawUrl.split('').reverse().join('');
+      return btoa(unescape(encodeURIComponent(reversed)));
+    })();
+
+    function resolveSourceEndpoint() {
+      const reversed = decodeURIComponent(escape(atob(ENCODED_SOURCE)));
+      return reversed.split('').reverse().join('');
+    }
+
+    // Tải thưa hơn, chia nhỏ danh sách và tự giãn thời gian khi lỗi.
+    const POLL_INTERVAL_MS = 30000;
+    const MAX_POLL_INTERVAL_MS = 300000;
+    const REQUEST_TIMEOUT_MS = 20000;
+    const MOBILE_PAGE_SIZE = 10;
+    const DESKTOP_PAGE_SIZE = 16;
+    const getPageSize = () => window.matchMedia('(min-width: 768px)').matches ? DESKTOP_PAGE_SIZE : MOBILE_PAGE_SIZE;
+    const FALLBACK_IMAGE = 'https://placehold.co/600x600/e2e8f0/475569?text=San+Pham';
+
+    let allProducts = [];
+    let selectedEpisode = '__ALL__';
+    let lastSnapshotHash = null;
+    let isFetching = false;
+    let currentPage = 1;
+    let pollTimer = null;
+    let failureCount = 0;
+
+    const loadingEl = document.getElementById('loading');
+    const errorBoxEl = document.getElementById('errorBox');
+    const errorTitleEl = document.getElementById('errorTitle');
+    const errorDetailEl = document.getElementById('errorDetail');
+    const gridEl = document.getElementById('productGrid');
+    const episodeSelectEl = document.getElementById('episodeSelect');
+    const searchInputEl = document.getElementById('searchInput');
+    const totalCountEl = document.getElementById('totalCount');
+    const paginationEl = document.getElementById('pagination');
+    const prevPageBtn = document.getElementById('prevPageBtn');
+    const nextPageBtn = document.getElementById('nextPageBtn');
+    const backToFirstPageBtn = document.getElementById('backToFirstPageBtn');
+
+    function escapeHtml(text) {
+      return String(text ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function safeHttpUrl(rawUrl, fallback = '') {
+      const value = String(rawUrl ?? '').trim();
+      return /^https?:\/\//i.test(value) ? value : fallback;
+    }
+
+    function upgradeImageUrl(rawUrl) {
+      const url = safeHttpUrl(rawUrl);
+      if (!url) return FALLBACK_IMAGE;
+      let upgraded = url.replace(/resize-(jpeg|webp):\d+:\d+/gi, 'resize-$1:480:480');
+      upgraded = upgraded.replace(/_tn(\.[a-z]+)?$/i, '$1');
+      return upgraded;
+    }
+
+    function extractEpisodeNumber(rawEpisode) {
+      const match = String(rawEpisode ?? '').match(/\d+/);
+      return match ? Number(match[0]) : null;
+    }
+
+    function formatEpisodeLabel(rawEpisode) {
+      const val = String(rawEpisode ?? '').trim();
+      if (!val) return '';
+      if (/^tập\b/i.test(val) || /^ep\b/i.test(val)) {
+        return val.replace(/^ep\b/i, 'Tập');
+      }
+      return `Tập ${val}`;
+    }
+
+    function compareEpisodesAsc(a, b) {
+      const numA = extractEpisodeNumber(a);
+      const numB = extractEpisodeNumber(b);
+      if (numA !== null && numB !== null && numA !== numB) return numA - numB;
+      return String(a).localeCompare(String(b), 'vi', { numeric: true });
+    }
+
+    function normalizeAndOrderProducts(rawList) {
+      if (!Array.isArray(rawList)) return [];
+
+      const items = [];
+      let maxEpNum = null;
+      let latestEpText = '';
+
+      for (let index = 0; index < rawList.length; index++) {
+        const row = rawList[index];
+        const obj = Array.isArray(row)
+          ? {
+              stt: row[0] ?? index + 1,
+              episode: String(row[1] ?? '').trim(),
+              link: String(row[2] ?? '').trim(),
+              note: String(row[3] ?? '').trim(),
+              title: row[4] || 'Xem chi tiết sản phẩm',
+              image: row[5] || ''
+            }
+          : {
+              stt: row?.stt ?? index + 1,
+              episode: String(row?.episode ?? '').trim(),
+              link: String(row?.link ?? '').trim(),
+              note: String(row?.note ?? '').trim(),
+              title: row?.title || 'Xem chi tiết sản phẩm',
+              image: row?.image || row?.img || row?.thumbnail || row?.cover || ''
+            };
+
+        const link = safeHttpUrl(obj.link);
+        if (!link) continue;
+
+        const episodeNum = extractEpisodeNumber(obj.episode);
+        if (episodeNum !== null && (maxEpNum === null || episodeNum > maxEpNum)) {
+          maxEpNum = episodeNum;
+        }
+
+        items.push({
+          stt: obj.stt,
+          episode: obj.episode,
+          episodeNum,
+          link,
+          note: obj.note,
+          title: String(obj.title),
+          image: upgradeImageUrl(obj.image),
+          isLatestEpisode: false,
+          _orderIndex: index
+        });
+      }
+
+      if (maxEpNum === null) {
+        for (let i = items.length - 1; i >= 0; i--) {
+          if (items[i].episode) {
+            latestEpText = items[i].episode;
+            break;
+          }
+        }
+      }
+
+      for (const item of items) {
+        item.isLatestEpisode = maxEpNum !== null
+          ? item.episodeNum === maxEpNum
+          : Boolean(latestEpText && item.episode === latestEpText);
+      }
+
+      items.sort((a, b) => {
+        if (a.isLatestEpisode !== b.isLatestEpisode) return a.isLatestEpisode ? -1 : 1;
+        if (a.episodeNum !== null && b.episodeNum !== null && a.episodeNum !== b.episodeNum) {
+          return a.episodeNum - b.episodeNum;
+        }
+        const sttA = Number(a.stt);
+        const sttB = Number(b.stt);
+        if (Number.isFinite(sttA) && Number.isFinite(sttB) && sttA !== sttB) {
+          return sttA - sttB;
+        }
+        return a._orderIndex - b._orderIndex;
+      });
+
+      return items;
+    }
+
+    // Hash gọn thay cho việc giữ một chuỗi JSON lớn trong RAM.
+    function getProductsHash(products) {
+      let hash = 2166136261;
+      const add = (value) => {
+        const str = String(value ?? '');
+        for (let i = 0; i < str.length; i++) {
+          hash ^= str.charCodeAt(i);
+          hash = Math.imul(hash, 16777619);
+        }
+        hash ^= 31;
+        hash = Math.imul(hash, 16777619);
+      };
+
+      add(products.length);
+      for (const p of products) {
+        add(p.stt);
+        add(p.episode);
+        add(p.link);
+        add(p.note);
+        add(p.title);
+        add(p.image);
+      }
+      return hash >>> 0;
+    }
+
+    function syncEpisodeSelect(products) {
+      const episodes = Array.from(new Set(products.map(p => p.episode).filter(Boolean)))
+        .sort(compareEpisodesAsc);
+
+      if (selectedEpisode !== '__ALL__' && !episodes.includes(selectedEpisode)) {
+        selectedEpisode = '__ALL__';
+      }
+
+      episodeSelectEl.innerHTML =
+        '<option value="__ALL__">Tất cả các tập</option>' +
+        episodes.map(ep =>
+          `<option value="${escapeHtml(ep)}">${escapeHtml(formatEpisodeLabel(ep))}</option>`
+        ).join('');
+      episodeSelectEl.value = selectedEpisode;
+    }
+
+    function getFilteredProducts() {
+      const keyword = searchInputEl.value.toLocaleLowerCase('vi').trim();
+
+      return allProducts.filter(p => {
+        if (selectedEpisode !== '__ALL__' && p.episode !== selectedEpisode) return false;
+        if (!keyword) return true;
+
+        return (
+          String(p.stt ?? '').toLocaleLowerCase('vi').includes(keyword) ||
+          String(p.episode ?? '').toLocaleLowerCase('vi').includes(keyword) ||
+          formatEpisodeLabel(p.episode).toLocaleLowerCase('vi').includes(keyword) ||
+          String(p.title ?? '').toLocaleLowerCase('vi').includes(keyword) ||
+          String(p.note ?? '').toLocaleLowerCase('vi').includes(keyword)
+        );
+      });
+    }
+
+    function formatTimeNow() {
+      return new Date().toLocaleTimeString('vi-VN', { hour12: false });
+    }
+
+    function setSyncBadge() { /* Đồng bộ chạy ngầm, không hiển thị trạng thái */ }
+
+    function scheduleNextPoll(delay = POLL_INTERVAL_MS) {
+      clearTimeout(pollTimer);
+      if (document.hidden) return;
+      pollTimer = setTimeout(() => loadProducts({ silent: true }), delay);
+    }
+
+    async function loadProducts({ silent = false } = {}) {
+      if (isFetching || document.hidden) return;
+      isFetching = true;
+
+      const isInitialLoad = allProducts.length === 0;
+      if (!silent && isInitialLoad) {
+        loadingEl.classList.remove('hidden');
+        errorBoxEl.classList.add('hidden');
+        gridEl.classList.add('hidden');
+        paginationEl.classList.add('hidden');
+      }
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+
+      try {
+        const baseUrl = resolveSourceEndpoint();
+        const targetUrl = baseUrl + (baseUrl.includes('?') ? '&' : '?') + '_t=' + Date.now();
+        const response = await fetch(targetUrl, {
+          method: 'GET',
+          redirect: 'follow',
+          cache: 'no-store',
+          signal: controller.signal
+        });
+
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        const parsed = await response.json();
+        if (parsed && !Array.isArray(parsed) && parsed.error) {
+          throw new Error(parsed.error);
+        }
+
+        const ordered = normalizeAndOrderProducts(parsed);
+        const newHash = getProductsHash(ordered);
+        const hasChanged = newHash !== lastSnapshotHash;
+
+        if (hasChanged || isInitialLoad) {
+          allProducts = ordered;
+          lastSnapshotHash = newHash;
+          currentPage = 1;
+
+          loadingEl.classList.add('hidden');
+          errorBoxEl.classList.add('hidden');
+          gridEl.classList.remove('hidden');
+          gridEl.classList.add('grid');
+
+          syncEpisodeSelect(allProducts);
+          applyFilterAndRender();
+        }
+
+        failureCount = 0;
+        setSyncBadge(`Tự động 30s · ${formatTimeNow()}`, 'ok');
+        scheduleNextPoll(POLL_INTERVAL_MS);
+      } catch (err) {
+        failureCount++;
+        const delay = Math.min(
+          POLL_INTERVAL_MS * Math.pow(2, Math.min(failureCount, 4)),
+          MAX_POLL_INTERVAL_MS
+        );
+
+        if (allProducts.length === 0) {
+          showError(
+            'Không thể tải dữ liệu sản phẩm',
+            err?.name === 'AbortError' ? 'Kết nối quá thời gian chờ' : (err?.message || 'Lỗi kết nối')
+          );
+        } else {
+          setSyncBadge(`Lỗi đồng bộ · ${formatTimeNow()}`, 'warn');
+        }
+        scheduleNextPoll(delay);
+      } finally {
+        clearTimeout(timeoutId);
+        isFetching = false;
+      }
+    }
+
+    function showError(title, detail) {
+      loadingEl.classList.add('hidden');
+      gridEl.classList.add('hidden');
+      paginationEl.classList.add('hidden');
+      errorTitleEl.textContent = title;
+      errorDetailEl.textContent = detail;
+      errorBoxEl.classList.remove('hidden');
+    }
+
+    function updateCount(shown, total) {
+      if (!total) {
+        totalCountEl.textContent = 'Chưa có sản phẩm nào';
+        return;
+      }
+      const epText = selectedEpisode === '__ALL__' ? '' : ` · ${formatEpisodeLabel(selectedEpisode)}`;
+      totalCountEl.textContent = shown === total && selectedEpisode === '__ALL__'
+        ? `Tổng ${total} sản phẩm`
+        : `Hiển thị ${shown} / ${total} sản phẩm${epText}`;
+    }
+
+    function applyFilterAndRender() {
+      const filtered = getFilteredProducts();
+      const totalPages = Math.max(1, Math.ceil(filtered.length / getPageSize()));
+      if (currentPage > totalPages) currentPage = totalPages;
+      updateCount(filtered.length, allProducts.length);
+      renderProducts(filtered);
+    }
+
+    function renderProducts(products) {
+      const pageSize = getPageSize();
+      const totalPages = Math.max(1, Math.ceil(products.length / pageSize));
+      currentPage = Math.min(Math.max(1, currentPage), totalPages);
+
+      if (products.length === 0) {
+        gridEl.innerHTML = `
+          <div class="col-span-full text-center py-14 text-slate-400 text-sm">
+            Không tìm thấy sản phẩm phù hợp.
+          </div>`;
+        paginationEl.classList.add('hidden');
+        return;
+      }
+
+      const start = (currentPage - 1) * pageSize;
+      const pageItems = products.slice(start, start + pageSize);
+
+      const html = pageItems.map(item => {
+        const stt = escapeHtml(item.stt);
+        const epLabel = escapeHtml(formatEpisodeLabel(item.episode));
+        const title = escapeHtml(item.title);
+        const note = escapeHtml(item.note);
+        const safeLink = escapeHtml(item.link);
+        const safeImage = escapeHtml(item.image || FALLBACK_IMAGE);
+
+        return `
+          <a href="${safeLink}" target="_blank" rel="noopener noreferrer"
+             class="group bg-white rounded-2xl border ${item.isLatestEpisode ? 'border-rose-300 ring-2 ring-rose-500/15' : 'border-slate-200/80'} overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col"
+             style="content-visibility:auto;contain-intrinsic-size:320px">
+            <div class="relative aspect-square bg-slate-100 overflow-hidden">
+              <div class="absolute top-2.5 left-2.5 right-2.5 z-10 flex items-start justify-between gap-1.5">
+                <div class="flex items-center gap-1.5">
+                  <span class="bg-rose-500 text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow">#${stt}</span>
+                  ${epLabel ? `<span class="bg-slate-900/85 text-white text-xs font-semibold px-2.5 py-1 rounded-lg shadow">${epLabel}</span>` : ''}
+                </div>
+                ${item.isLatestEpisode ? '<span class="bg-rose-700 text-white text-[11px] font-bold px-2 py-0.5 rounded-md shadow">Mới</span>' : ''}
+              </div>
+              <img src="${safeImage}" alt="${title}" loading="lazy" decoding="async" fetchpriority="low"
+                   onerror="this.onerror=null;this.src='${FALLBACK_IMAGE}';"
+                   class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
+            </div>
+            <div class="p-3.5 flex-1 flex flex-col justify-between">
+              <div>
+                <h2 class="text-sm font-medium text-slate-800 line-clamp-2 group-hover:text-pink-600 transition-colors">${title}</h2>
+                ${note ? `<p class="mt-2 text-xs text-amber-800 bg-amber-50 border border-amber-200/80 px-2.5 py-1 rounded-lg line-clamp-2">${note}</p>` : ''}
+              </div>
+              <span class="mt-3 inline-flex items-center text-xs font-semibold text-pink-600">Xem sản phẩm →</span>
+            </div>
+          </a>`;
+      }).join('');
+
+      gridEl.innerHTML = html;
+
+      paginationEl.classList.toggle('hidden', totalPages <= 1);
+      backToFirstPageBtn.classList.toggle('hidden', currentPage <= 1);
+      prevPageBtn.disabled = currentPage <= 1;
+      nextPageBtn.disabled = currentPage >= totalPages;
+    }
+
+    prevPageBtn.addEventListener('click', () => {
+      if (currentPage > 1) {
+        currentPage--;
+        applyFilterAndRender();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    nextPageBtn.addEventListener('click', () => {
+      const totalPages = Math.ceil(getFilteredProducts().length / getPageSize());
+      if (currentPage < totalPages) {
+        currentPage++;
+        applyFilterAndRender();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    backToFirstPageBtn.addEventListener('click', () => {
+      currentPage = 1;
+      applyFilterAndRender();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+
+    let lastPageSize = getPageSize();
+    window.addEventListener('resize', () => {
+      const nextPageSize = getPageSize();
+      if (nextPageSize !== lastPageSize) {
+        lastPageSize = nextPageSize;
+        currentPage = 1;
+        applyFilterAndRender();
+      }
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        clearTimeout(pollTimer);
+      } else {
+        loadProducts({ silent: true });
+      }
+    });
+
+    episodeSelectEl.addEventListener('change', () => {
+      selectedEpisode = episodeSelectEl.value;
+      currentPage = 1;
+      applyFilterAndRender();
+    });
+
+    searchInputEl.addEventListener('input', () => {
+      currentPage = 1;
+      applyFilterAndRender();
+    });
+
+    loadProducts({ silent: false });
+  </script>
+</body>
+</html>
